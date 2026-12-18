@@ -5,6 +5,9 @@ import 'player.dart';
 class Game {
   String mode;
   int target, bf, active, round;
+
+  /// Quién jugó el primer turno: cada ronda empieza al volver a ese jugador.
+  int first;
   bool flip, team, over;
   List<Player> players;
   List<bool> scored;
@@ -18,6 +21,7 @@ class Game {
     required this.team,
     required this.players,
     this.active = 0,
+    this.first = 0,
     this.round = 1,
     this.over = false,
     List<bool>? scored,
@@ -27,7 +31,7 @@ class Game {
 
   Map<String, dynamic> toJson() => {
         'mode': mode, 'target': target, 'bf': bf, 'flip': flip, 'team': team,
-        'active': active, 'round': round, 'over': over,
+        'active': active, 'first': first, 'round': round, 'over': over,
         'players': players.map((p) => p.toJson()).toList(),
         'scored': scored, 'log': log,
       };
@@ -39,6 +43,7 @@ class Game {
         flip: j['flip'] as bool,
         team: j['team'] as bool,
         active: j['active'] as int,
+        first: j['first'] as int? ?? 0, // no existe en partidas antiguas
         round: j['round'] as int,
         over: j['over'] as bool,
         players: (j['players'] as List)

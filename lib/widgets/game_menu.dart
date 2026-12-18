@@ -10,6 +10,7 @@ void showGameMenu(
   Game game, {
   required VoidCallback onNewGame,
   required VoidCallback onRematch,
+  VoidCallback? onDecideStarter,
   required VoidCallback onFlip,
   required VoidCallback onSwitchActive,
   required VoidCallback onPreviewVictory,
@@ -53,6 +54,7 @@ void showGameMenu(
             const SizedBox(height: 12),
             item('Nueva partida', onNewGame),
             item('Revancha (mismos jugadores)', onRematch),
+            if (onDecideStarter != null) item('Sortear quién empieza', onDecideStarter),
             item('Girar panel de arriba', onFlip),
             item('Cambiar quién juega ahora', onSwitchActive),
             item('Probar animación de victoria', onPreviewVictory),

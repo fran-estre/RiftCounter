@@ -10,6 +10,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../core/colors.dart';
 import '../entities/game.dart';
 import '../entities/player.dart';
+import '../starter/starter_screen.dart';
 import '../victory/victory_entities.dart';
 import '../victory/victory_screen.dart';
 import '../widgets/game_menu.dart';
@@ -145,7 +146,7 @@ class _HomePageState extends State<HomePage> {
     _push();
     _log('Fin del turno de ${game.players[game.active].name}');
     game.active = (game.active + 1) % game.players.length;
-    if (game.active == 0) game.round++;
+    if (game.active == game.first) game.round++;
     game.scored = List<bool>.filled(game.bf, false);
     _commit();
   }
@@ -162,7 +163,19 @@ class _HomePageState extends State<HomePage> {
     undo.clear();
     _log('Revancha · meta ${g!.target}');
     _commit();
-    _toast('Revancha: empieza ${g!.players.first.name}');
+    _decideStarter();
+  }
+
+  /// Sortea quién empieza. Si se omite, empieza el primer jugador.
+  Future<void> _decideStarter() async {
+    final game = g!;
+    final first = await Navigator.of(context)
+        .push<int>(MaterialPageRoute(builder: (_) => StarterScreen(game: game)));
+    if (first == null || !mounted) return;
+    game.first = first;
+    game.active = first;
+    _log('Empieza ${game.players[first].name}');
+    _commit();
   }
 
   Future<void> _newGame() async {
@@ -179,6 +192,7 @@ class _HomePageState extends State<HomePage> {
         if (p.legLine.isNotEmpty) _log('${p.name} juega ${p.legLine}');
       }
       _commit();
+      if (mounted) _decideStarter();
     } else if (g == null) {
       g = Game(
         mode: '1v1', target: 8, bf: 2, flip: true, team: false,
@@ -343,6 +357,8 @@ class _HomePageState extends State<HomePage> {
       game,
       onNewGame: _newGame,
       onRematch: _rematch,
+      // Solo antes de la primera jugada, para no alterar una partida en curso.
+      onDecideStarter: undo.isEmpty ? _decideStarter : null,
       onFlip: () {
         game.flip = !game.flip;
         _commit();

@@ -2,6 +2,7 @@
 
 Contador de puntos para Riftbound:
 - Cada jugador puede elegir su leyenda (58, hasta Radiance), y su panel toma los colores de los dos dominios de esa leyenda.
+- Antes de empezar se sortea, con una ruleta o con dados de 20 caras, quién elige ir primero o segundo.
 - Los marcos imitan el estilo de las cartas.
 - Al ganar hay una animación: el panel ganador embiste al perdedor, lo rompe en fragmentos y aparece «VICTORIA — ¡eres el Campeón de la Grieta!».
 

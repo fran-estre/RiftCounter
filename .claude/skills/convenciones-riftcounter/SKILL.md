@@ -17,6 +17,7 @@ Contador de puntos para partidas de Riftbound, en Flutter y pensado para Android
 | `lib/data/` | Carga de las leyendas desde `assets/leyendas_riftbound.json` |
 | `lib/screens/` | Pantallas y diálogos. La lógica de la partida está en `home_page.dart` |
 | `lib/widgets/` | Piezas visuales reutilizables; reciben datos y avisan con callbacks |
+| `lib/starter/` | Sorteo de quién empieza: ruleta y dados de 20 caras |
 | `lib/victory/` | Animación de victoria |
 
 ## Estilo
