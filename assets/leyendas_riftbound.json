@@ -1,0 +1,670 @@
+{
+ "version": "2026-12-18",
+ "note": "58 leyendas hasta Radiance. Legacy (29 ene 2027) se añadirá cuando se publiquen sus dominios.",
+ "domains": {
+  "fury": {
+   "es": "Furia",
+   "color": "#E5484D"
+  },
+  "calm": {
+   "es": "Calma",
+   "color": "#2FB67C"
+  },
+  "mind": {
+   "es": "Mente",
+   "color": "#4F86FF"
+  },
+  "body": {
+   "es": "Cuerpo",
+   "color": "#FF8A3D"
+  },
+  "chaos": {
+   "es": "Caos",
+   "color": "#9B5CFF"
+  },
+  "order": {
+   "es": "Orden",
+   "color": "#E8B64C"
+  }
+ },
+ "legends": [
+  {
+   "id": "ekko-boy-who-shattered-time",
+   "champion": "Ekko",
+   "title": "Boy Who Shattered Time",
+   "domains": [
+    "fury",
+    "mind"
+   ],
+   "set": "RAD",
+   "setName": "Radiance"
+  },
+  {
+   "id": "evelynn-agony-s-embrace",
+   "champion": "Evelynn",
+   "title": "Agony's Embrace",
+   "domains": [
+    "body",
+    "chaos"
+   ],
+   "set": "RAD",
+   "setName": "Radiance"
+  },
+  {
+   "id": "jarvan-iv-exemplar-of-demacia",
+   "champion": "Jarvan IV",
+   "title": "Exemplar of Demacia",
+   "domains": [
+    "body",
+    "order"
+   ],
+   "set": "RAD",
+   "setName": "Radiance"
+  },
+  {
+   "id": "k-sante-pride-of-nazumah",
+   "champion": "K'Sante",
+   "title": "Pride of Nazumah",
+   "domains": [
+    "calm",
+    "body"
+   ],
+   "set": "RAD",
+   "setName": "Radiance"
+  },
+  {
+   "id": "mordekaiser-iron-revenant",
+   "champion": "Mordekaiser",
+   "title": "Iron Revenant",
+   "domains": [
+    "fury",
+    "order"
+   ],
+   "set": "RAD",
+   "setName": "Radiance"
+  },
+  {
+   "id": "orianna-lady-of-clockwork",
+   "champion": "Orianna",
+   "title": "Lady of Clockwork",
+   "domains": [
+    "calm",
+    "mind"
+   ],
+   "set": "RAD",
+   "setName": "Radiance"
+  },
+  {
+   "id": "riven-the-exile",
+   "champion": "Riven",
+   "title": "The Exile",
+   "domains": [
+    "calm",
+    "chaos"
+   ],
+   "set": "RAD",
+   "setName": "Radiance"
+  },
+  {
+   "id": "seraphine-starry-eyed-songstress",
+   "champion": "Seraphine",
+   "title": "Starry-Eyed Songstress",
+   "domains": [
+    "mind",
+    "order"
+   ],
+   "set": "RAD",
+   "setName": "Radiance"
+  },
+  {
+   "id": "ziggs-hexplosives-expert",
+   "champion": "Ziggs",
+   "title": "Hexplosives Expert",
+   "domains": [
+    "fury",
+    "chaos"
+   ],
+   "set": "RAD",
+   "setName": "Radiance"
+  },
+  {
+   "id": "akali-rogue-assassin",
+   "champion": "Akali",
+   "title": "Rogue Assassin",
+   "domains": [
+    "fury",
+    "calm"
+   ],
+   "set": "VEN",
+   "setName": "Vendetta"
+  },
+  {
+   "id": "ambessa-matriarch-of-war",
+   "champion": "Ambessa",
+   "title": "Matriarch of War",
+   "domains": [
+    "body",
+    "order"
+   ],
+   "set": "VEN",
+   "setName": "Vendetta"
+  },
+  {
+   "id": "jayce-defender-of-tomorrow",
+   "champion": "Jayce",
+   "title": "Defender of Tomorrow",
+   "domains": [
+    "mind",
+    "body"
+   ],
+   "set": "VEN",
+   "setName": "Vendetta"
+  },
+  {
+   "id": "kennen-heart-of-the-tempest",
+   "champion": "Kennen",
+   "title": "Heart of the Tempest",
+   "domains": [
+    "chaos",
+    "order"
+   ],
+   "set": "VEN",
+   "setName": "Vendetta"
+  },
+  {
+   "id": "mel-soul-s-reflection",
+   "champion": "Mel",
+   "title": "Soul's Reflection",
+   "domains": [
+    "mind",
+    "chaos"
+   ],
+   "set": "VEN",
+   "setName": "Vendetta"
+  },
+  {
+   "id": "nasus-curator-of-the-sands",
+   "champion": "Nasus",
+   "title": "Curator of the Sands",
+   "domains": [
+    "calm",
+    "mind"
+   ],
+   "set": "VEN",
+   "setName": "Vendetta"
+  },
+  {
+   "id": "renekton-butcher-of-the-sands",
+   "champion": "Renekton",
+   "title": "Butcher of the Sands",
+   "domains": [
+    "fury",
+    "body"
+   ],
+   "set": "VEN",
+   "setName": "Vendetta"
+  },
+  {
+   "id": "shen-eye-of-twilight",
+   "champion": "Shen",
+   "title": "Eye of Twilight",
+   "domains": [
+    "calm",
+    "order"
+   ],
+   "set": "VEN",
+   "setName": "Vendetta"
+  },
+  {
+   "id": "zed-master-of-shadows",
+   "champion": "Zed",
+   "title": "Master of Shadows",
+   "domains": [
+    "fury",
+    "chaos"
+   ],
+   "set": "VEN",
+   "setName": "Vendetta"
+  },
+  {
+   "id": "diana-scorn-of-the-moon",
+   "champion": "Diana",
+   "title": "Scorn of the Moon",
+   "domains": [
+    "mind",
+    "chaos"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "ivern-green-father",
+   "champion": "Ivern",
+   "title": "Green Father",
+   "domains": [
+    "calm",
+    "order"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "jhin-virtuoso",
+   "champion": "Jhin",
+   "title": "Virtuoso",
+   "domains": [
+    "fury",
+    "mind"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "kha-zix-voidreaver",
+   "champion": "Kha'Zix",
+   "title": "Voidreaver",
+   "domains": [
+    "body",
+    "chaos"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "leblanc-deceiver",
+   "champion": "LeBlanc",
+   "title": "Deceiver",
+   "domains": [
+    "mind",
+    "order"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "lillia-bashful-bloom",
+   "champion": "Lillia",
+   "title": "Bashful Bloom",
+   "domains": [
+    "calm",
+    "mind"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "master-yi-wuju-master",
+   "champion": "Master Yi",
+   "title": "Wuju Master",
+   "domains": [
+    "calm",
+    "body"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "poppy-keeper-of-the-hammer",
+   "champion": "Poppy",
+   "title": "Keeper of the Hammer",
+   "domains": [
+    "body",
+    "order"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "pyke-bloodharbor-ripper",
+   "champion": "Pyke",
+   "title": "Bloodharbor Ripper",
+   "domains": [
+    "fury",
+    "chaos"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "rengar-pridestalker",
+   "champion": "Rengar",
+   "title": "Pridestalker",
+   "domains": [
+    "fury",
+    "body"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "vex-gloomist",
+   "champion": "Vex",
+   "title": "Gloomist",
+   "domains": [
+    "calm",
+    "chaos"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "vi-piltover-enforcer",
+   "champion": "Vi",
+   "title": "Piltover Enforcer",
+   "domains": [
+    "fury",
+    "order"
+   ],
+   "set": "UNL",
+   "setName": "Unleashed"
+  },
+  {
+   "id": "azir-emperor-of-the-sands",
+   "champion": "Azir",
+   "title": "Emperor of the Sands",
+   "domains": [
+    "calm",
+    "order"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "draven-glorious-executioner",
+   "champion": "Draven",
+   "title": "Glorious Executioner",
+   "domains": [
+    "fury",
+    "chaos"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "ezreal-prodigal-explorer",
+   "champion": "Ezreal",
+   "title": "Prodigal Explorer",
+   "domains": [
+    "mind",
+    "chaos"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "fiora-grand-duelist",
+   "champion": "Fiora",
+   "title": "Grand Duelist",
+   "domains": [
+    "body",
+    "order"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "irelia-blade-dancer",
+   "champion": "Irelia",
+   "title": "Blade Dancer",
+   "domains": [
+    "calm",
+    "chaos"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "jax-grandmaster-at-arms",
+   "champion": "Jax",
+   "title": "Grandmaster at Arms",
+   "domains": [
+    "calm",
+    "body"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "lucian-purifier",
+   "champion": "Lucian",
+   "title": "Purifier",
+   "domains": [
+    "fury",
+    "body"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "ornn-fire-below-the-mountain",
+   "champion": "Ornn",
+   "title": "Fire Below the Mountain",
+   "domains": [
+    "calm",
+    "mind"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "rek-sai-void-burrower",
+   "champion": "Rek'Sai",
+   "title": "Void Burrower",
+   "domains": [
+    "fury",
+    "order"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "renata-glasc-chem-baroness",
+   "champion": "Renata Glasc",
+   "title": "Chem-Baroness",
+   "domains": [
+    "mind",
+    "order"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "rumble-mechanized-menace",
+   "champion": "Rumble",
+   "title": "Mechanized Menace",
+   "domains": [
+    "fury",
+    "mind"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "sivir-battle-mistress",
+   "champion": "Sivir",
+   "title": "Battle Mistress",
+   "domains": [
+    "body",
+    "chaos"
+   ],
+   "set": "SFD",
+   "setName": "Spiritforged"
+  },
+  {
+   "id": "annie-dark-child",
+   "champion": "Annie",
+   "title": "Dark Child",
+   "domains": [
+    "fury",
+    "chaos"
+   ],
+   "set": "OGS",
+   "setName": "Proving Grounds"
+  },
+  {
+   "id": "garen-might-of-demacia",
+   "champion": "Garen",
+   "title": "Might of Demacia",
+   "domains": [
+    "body",
+    "order"
+   ],
+   "set": "OGS",
+   "setName": "Proving Grounds"
+  },
+  {
+   "id": "lux-lady-of-luminosity",
+   "champion": "Lux",
+   "title": "Lady of Luminosity",
+   "domains": [
+    "mind",
+    "order"
+   ],
+   "set": "OGS",
+   "setName": "Proving Grounds"
+  },
+  {
+   "id": "master-yi-wuju-bladesman",
+   "champion": "Master Yi",
+   "title": "Wuju Bladesman",
+   "domains": [
+    "calm",
+    "body"
+   ],
+   "set": "OGS",
+   "setName": "Proving Grounds"
+  },
+  {
+   "id": "ahri-nine-tailed-fox",
+   "champion": "Ahri",
+   "title": "Nine-Tailed Fox",
+   "domains": [
+    "calm",
+    "mind"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "darius-hand-of-noxus",
+   "champion": "Darius",
+   "title": "Hand of Noxus",
+   "domains": [
+    "fury",
+    "order"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "jinx-loose-cannon",
+   "champion": "Jinx",
+   "title": "Loose Cannon",
+   "domains": [
+    "fury",
+    "chaos"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "kai-sa-daughter-of-the-void",
+   "champion": "Kai'Sa",
+   "title": "Daughter of the Void",
+   "domains": [
+    "fury",
+    "mind"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "lee-sin-blind-monk",
+   "champion": "Lee Sin",
+   "title": "Blind Monk",
+   "domains": [
+    "calm",
+    "body"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "leona-radiant-dawn",
+   "champion": "Leona",
+   "title": "Radiant Dawn",
+   "domains": [
+    "calm",
+    "order"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "miss-fortune-bounty-hunter",
+   "champion": "Miss Fortune",
+   "title": "Bounty Hunter",
+   "domains": [
+    "body",
+    "chaos"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "sett-the-boss",
+   "champion": "Sett",
+   "title": "The Boss",
+   "domains": [
+    "body",
+    "order"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "teemo-swift-scout",
+   "champion": "Teemo",
+   "title": "Swift Scout",
+   "domains": [
+    "mind",
+    "chaos"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "viktor-herald-of-the-arcane",
+   "champion": "Viktor",
+   "title": "Herald of the Arcane",
+   "domains": [
+    "mind",
+    "order"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "volibear-relentless-storm",
+   "champion": "Volibear",
+   "title": "Relentless Storm",
+   "domains": [
+    "fury",
+    "body"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  },
+  {
+   "id": "yasuo-unforgiven",
+   "champion": "Yasuo",
+   "title": "Unforgiven",
+   "domains": [
+    "calm",
+    "chaos"
+   ],
+   "set": "OGN",
+   "setName": "Origins"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+*.symbols
+*.map.json
+
+# Android
+android/.gradle/
+android/local.properties
+android/captures/
+android/**/GeneratedPluginRegistrant.java
+
+# Claves de firma: no subir nunca
+android/key.properties
+*.jks
+*.keystore
+
+# IDE y sistema
+.idea/
+*.iml
+*.log
+.DS_Store
+Thumbs.db
