@@ -119,6 +119,10 @@ class _VictoryScreenState extends State<VictoryScreen> with SingleTickerProvider
   @override
   void dispose() {
     c.dispose();
+    // Aquí y no al cerrar la ruta: durante el desvanecido aún se dibujan.
+    for (final s in widget.shots.values) {
+      s.img.dispose();
+    }
     super.dispose();
   }
 

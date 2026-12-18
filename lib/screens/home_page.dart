@@ -229,9 +229,6 @@ class _HomePageState extends State<HomePage> {
       ),
       transitionsBuilder: (_, a, __, child) => FadeTransition(opacity: a, child: child),
     ));
-    for (final s in shots.values) {
-      s.img.dispose();
-    }
     celebrating = false;
     if (preview) return;
     if (res == 'rematch') _rematch();
