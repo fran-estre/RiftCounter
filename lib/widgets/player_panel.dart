@@ -7,6 +7,7 @@ import '../core/colors.dart';
 import '../entities/game.dart';
 import '../entities/player.dart';
 import 'card_frame.dart';
+import 'turn_border.dart';
 
 /// Panel de un jugador: nombre, marcador y campos de batalla.
 class PlayerPanel extends StatelessWidget {
@@ -53,57 +54,60 @@ class PlayerPanel extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(20, 18, 20, 21),
             child: Column(children: [
         // Banda con el nombre, como la barra de título de una carta
-        ClipPath(
-          clipper: const BannerClipper(),
-          child: Container(
-            margin: const EdgeInsets.only(left: 24),
-            padding: const EdgeInsets.fromLTRB(22, 5, 18, 5),
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                colors: [
-                  Color.lerp(c1, Colors.black, .26)!,
-                  Color.lerp(c2, Colors.black, .26)!,
-                ],
-                stops: const [.15, .85],
+        TurnBorder(
+          active: on,
+          child: ClipPath(
+            clipper: const BannerClipper(),
+            child: Container(
+              margin: const EdgeInsets.only(left: 24),
+              padding: const EdgeInsets.fromLTRB(22, 5, 18, 5),
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  colors: [
+                    Color.lerp(c1, Colors.black, .26)!,
+                    Color.lerp(c2, Colors.black, .26)!,
+                  ],
+                  stops: const [.15, .85],
+                ),
+                border: const Border(top: BorderSide(color: Colors.white38)),
               ),
-              border: const Border(top: BorderSide(color: Colors.white38)),
-            ),
-            child: Row(children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(p.name,
-                        overflow: TextOverflow.ellipsis,
-                        style: const TextStyle(
-                            fontSize: 17,
-                            fontWeight: FontWeight.w800,
-                            color: Colors.white,
-                            height: 1.15,
-                            shadows: [Shadow(color: Colors.black54, blurRadius: 2, offset: Offset(0, 1))])),
-                    if (ll.isNotEmpty)
-                      Text(ll,
+              child: Row(children: [
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(p.name,
                           overflow: TextOverflow.ellipsis,
                           style: const TextStyle(
-                              fontSize: 12,
-                              fontWeight: FontWeight.w600,
-                              color: Color(0xD9FFFFFF),
+                              fontSize: 17,
+                              fontWeight: FontWeight.w800,
+                              color: Colors.white,
                               height: 1.15,
-                              shadows: [Shadow(color: Colors.black54, blurRadius: 2)])),
-                  ],
+                              shadows: [Shadow(color: Colors.black54, blurRadius: 2, offset: Offset(0, 1))])),
+                      if (ll.isNotEmpty)
+                        Text(ll,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(
+                                fontSize: 12,
+                                fontWeight: FontWeight.w600,
+                                color: Color(0xD9FFFFFF),
+                                height: 1.15,
+                                shadows: [Shadow(color: Colors.black54, blurRadius: 2)])),
+                    ],
+                  ),
                 ),
-              ),
-              if (on)
-                Container(
-                  padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-                  decoration:
-                      BoxDecoration(color: kGold, borderRadius: BorderRadius.circular(4)),
-                  child: const Text('Su turno',
-                      style: TextStyle(
-                          fontSize: 12, fontWeight: FontWeight.w800, color: kGoldDark)),
-                ),
-            ]),
+                if (on)
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
+                    decoration:
+                        BoxDecoration(color: kGold, borderRadius: BorderRadius.circular(4)),
+                    child: const Text('Su turno',
+                        style: TextStyle(
+                            fontSize: 12, fontWeight: FontWeight.w800, color: kGoldDark)),
+                  ),
+              ]),
+            ),
           ),
         ),
         Expanded(

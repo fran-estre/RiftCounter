@@ -81,16 +81,19 @@ class CardFramePainter extends CustomPainter {
   bool shouldRepaint(covariant CardFramePainter old) => old.color != color || old.color2 != color2 || old.on != on;
 }
 
-/// Banda del nombre con el extremo derecho cortado en diagonal.
+/// Contorno de la banda del nombre, con el extremo derecho en diagonal.
+Path bannerPath(Size s) => Path()
+  ..moveTo(24, 0)
+  ..lineTo(s.width, 0)
+  ..lineTo(s.width - 10, s.height)
+  ..lineTo(24, s.height)
+  ..close();
+
+/// Recorta la banda del nombre con la forma de [bannerPath].
 class BannerClipper extends CustomClipper<Path> {
   const BannerClipper();
   @override
-  Path getClip(Size s) => Path()
-    ..moveTo(24, 0)
-    ..lineTo(s.width, 0)
-    ..lineTo(s.width - 10, s.height)
-    ..lineTo(24, s.height)
-    ..close();
+  Path getClip(Size s) => bannerPath(s);
   @override
   bool shouldReclip(covariant CustomClipper<Path> old) => false;
 }

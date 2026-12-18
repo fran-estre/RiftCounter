@@ -148,7 +148,6 @@ class _HomePageState extends State<HomePage> {
     if (game.active == 0) game.round++;
     game.scored = List<bool>.filled(game.bf, false);
     _commit();
-    _toast('Turno de ${game.players[game.active].name}');
   }
 
   void _undo() {
@@ -353,7 +352,6 @@ class _HomePageState extends State<HomePage> {
         game.active = (game.active + 1) % game.players.length;
         game.scored = List<bool>.filled(game.bf, false);
         _commit();
-        _toast('Ahora juega ${game.players[game.active].name}');
       },
       onPreviewVictory: () {
         final max = game.players.map((p) => p.score).reduce(math.max);
