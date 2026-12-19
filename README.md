@@ -13,7 +13,7 @@ Contador de puntos para Riftbound:
 1. **Android Studio**: https://developer.android.com/studio
    - Instálalo con las opciones por defecto y ábrelo una vez. El asistente descarga el Android SDK.
    - Entra en *More Actions → SDK Manager → SDK Tools* y marca **Android SDK Command-line Tools**. Pulsa Apply.
-2. **Flutter**: https://docs.flutter.dev/get-started/install/windows/mobile
+2. **Flutter 3.47 o superior** (canal estable): https://docs.flutter.dev/get-started/install/windows/mobile
    - Descarga el zip de Flutter y descomprímelo en `C:\src\flutter`. No lo pongas en `Program Files`.
    - Añade `C:\src\flutter\bin` al PATH:
      1. Busca «variables de entorno» en el menú Inicio.

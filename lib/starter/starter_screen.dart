@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../core/colors.dart';
@@ -50,7 +50,7 @@ class _StarterScreenState extends State<StarterScreen> {
           color: kBg2,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(16),
-            side: BorderSide(color: kGold.withOpacity(.5)),
+            side: BorderSide(color: kGold.withValues(alpha: .5)),
           ),
           child: InkWell(
             borderRadius: BorderRadius.circular(16),

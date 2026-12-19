@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 import 'dart:ui' as ui;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../core/colors.dart';
 import 'card_frame.dart';
@@ -87,7 +87,7 @@ class TurnBorderPainter extends CustomPainter {
       canvas.drawPath(path, _stroke(_light, 2.5));
       return;
     }
-    canvas.drawPath(path, _stroke(kGold.withOpacity(.45), 1.5));
+    canvas.drawPath(path, _stroke(kGold.withValues(alpha: .45), 1.5));
 
     final m = path.computeMetrics().first;
     // Tramo entre dos distancias; si cruza el inicio del contorno, continúa.
@@ -113,7 +113,7 @@ class TurnBorderPainter extends CustomPainter {
     ];
     final area = path.getBounds().inflate(24);
     void draw(double width, Paint layer) {
-      final paint = _stroke(_light.withOpacity(1 / _steps), width)..blendMode = BlendMode.plus;
+      final paint = _stroke(_light.withValues(alpha: 1 / _steps), width)..blendMode = BlendMode.plus;
       canvas.saveLayer(area, layer);
       for (final p in light) {
         canvas.drawPath(p, paint);

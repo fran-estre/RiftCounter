@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../core/colors.dart';
@@ -48,7 +48,7 @@ class _LegendPickerState extends State<LegendPicker> {
         rows.add(Padding(
           padding: const EdgeInsets.only(bottom: 4),
           child: Material(
-            color: Colors.white.withOpacity(.04),
+            color: Colors.white.withValues(alpha: .04),
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(12),
               side: sel ? const BorderSide(color: kGold, width: 2) : BorderSide.none,
@@ -111,7 +111,7 @@ class _LegendPickerState extends State<LegendPicker> {
                   selected: fil.contains(e.key),
                   avatar: domDot(e.value.color),
                   label: Text(e.value.es),
-                  selectedColor: kGold.withOpacity(.25),
+                  selectedColor: kGold.withValues(alpha: .25),
                   side: BorderSide(color: fil.contains(e.key) ? kGold : Colors.white24),
                   onSelected: (on) => setState(() {
                     if (on) {

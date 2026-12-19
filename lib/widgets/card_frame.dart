@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../core/colors.dart';
 
@@ -54,7 +54,7 @@ class CardFramePainter extends CustomPainter {
         ..shader = RadialGradient(
           center: Alignment.topLeft,
           radius: 1.1,
-          colors: [Color.lerp(base, color, .5)!, base.withOpacity(0)],
+          colors: [Color.lerp(base, color, .5)!, base.withValues(alpha: 0)],
         ).createShader(inner),
     );
     canvas.drawRect(
@@ -63,7 +63,7 @@ class CardFramePainter extends CustomPainter {
         ..shader = RadialGradient(
           center: Alignment.bottomRight,
           radius: 1.1,
-          colors: [Color.lerp(base, color2, .42)!, base.withOpacity(0)],
+          colors: [Color.lerp(base, color2, .42)!, base.withValues(alpha: 0)],
         ).createShader(inner),
     );
     canvas.restore();
@@ -73,7 +73,7 @@ class CardFramePainter extends CustomPainter {
       Paint()
         ..style = PaintingStyle.stroke
         ..strokeWidth = 1
-        ..color = kGold.withOpacity(.35),
+        ..color = kGold.withValues(alpha: .35),
     );
   }
 

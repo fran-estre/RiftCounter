@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -232,7 +232,7 @@ class _VictoryScreenState extends State<VictoryScreen> with SingleTickerProvider
                   fontWeight: FontWeight.w800,
                   color: Colors.white,
                   letterSpacing: 5,
-                  shadows: [Shadow(color: kGold.withOpacity(.6), blurRadius: 24)],
+                  shadows: [Shadow(color: kGold.withValues(alpha: .6), blurRadius: 24)],
                 )),
           ),
         ),

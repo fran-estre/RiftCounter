@@ -24,6 +24,8 @@ Contador de puntos para partidas de Riftbound, en Flutter y pensado para Android
 
 - Textos de la app y comentarios en español; identificadores en inglés.
 - Imports relativos dentro de `lib/`, agrupados: `dart:`, `package:`, propios.
+- Material se importa desde `package:material_ui/material_ui.dart`, no desde `package:flutter/material.dart`, que está obsoleto desde Flutter 3.47.
+- Transparencias con `color.withValues(alpha: …)`; `withOpacity` está obsoleto.
 - Colores desde `core/colors.dart`. Títulos con `GoogleFonts.cinzel`.
 - Estado con `setState`, sin gestor de estado externo.
 - Comentarios solo para explicar un porqué que no se ve en el código.

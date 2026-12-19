@@ -19,7 +19,7 @@ flutter analyze
 flutter test --timeout 60s
 ```
 
-- `analyze` no debe dar errores ni advertencias nuevas. Los avisos `deprecated_member_use` (`withOpacity`, `value`, `activeColor`) ya existían.
+- `analyze` debe terminar con «No issues found!». Cualquier aviso nuevo, aunque sea informativo, se corrige.
 - `flutter test` necesita `flutter_test` en `dev_dependencies`. Si falta, hay que añadirlo con `sdk: flutter`; eso lo hace el programador por encargo del orquestador.
 - Si un comando tarda más de lo razonable, córtalo e informa; no lo dejes colgado.
 
