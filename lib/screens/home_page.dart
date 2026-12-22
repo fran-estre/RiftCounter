@@ -114,7 +114,7 @@ class _HomePageState extends State<HomePage> {
 
   void _adj(int i, int d) {
     final p = g!.players[i];
-    if (p.score + d < 0) return;
+    if (g!.over || p.score + d < 0) return;
     _push();
     p.score += d;
     HapticFeedback.selectionClick();
