@@ -1,7 +1,7 @@
 import 'dart:math' as math;
 import 'dart:ui' as ui;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../core/colors.dart';
 import 'victory_entities.dart';
@@ -45,7 +45,7 @@ class VictoryPainter extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final full = Offset.zero & size;
     // Fondo
-    canvas.drawRect(full, Paint()..color = kBg.withOpacity((t / .06).clamp(0.0, 1.0)));
+    canvas.drawRect(full, Paint()..color = kBg.withValues(alpha: (t / .06).clamp(0.0, 1.0)));
 
     final after = t - tImpact; // fracción tras el choque
     final sec = after * totalMs / 1000 * .7; // segundos tras el choque (algo más lento para que se vean los fragmentos)
@@ -66,7 +66,7 @@ class VictoryPainter extends CustomPainter {
         full,
         Paint()
           ..shader = RadialGradient(
-            colors: [kGold.withOpacity(.28 * gl), kGold.withOpacity(0)],
+            colors: [kGold.withValues(alpha: .28 * gl), kGold.withValues(alpha: 0)],
           ).createShader(Rect.fromCircle(
               center: Offset(size.width / 2, size.height * .62),
               radius: size.longestSide * .6)),
@@ -98,7 +98,7 @@ class VictoryPainter extends CustomPainter {
           // destello en los fragmentos recién rotos
           if (sec < .25) {
             canvas.drawRect(Offset.zero & s.rect.size,
-                Paint()..color = Colors.white.withOpacity(.55 * (1 - sec / .25)));
+                Paint()..color = Colors.white.withValues(alpha: .55 * (1 - sec / .25)));
           }
           canvas.restore();
           canvas.drawPath(
@@ -106,7 +106,7 @@ class VictoryPainter extends CustomPainter {
               Paint()
                 ..style = PaintingStyle.stroke
                 ..strokeWidth = 1.4
-                ..color = kGold.withOpacity(.8 * op));
+                ..color = kGold.withValues(alpha: .8 * op));
           canvas.restore();
         }
       }
@@ -171,7 +171,7 @@ class VictoryPainter extends CustomPainter {
     canvas.drawRRect(
       RRect.fromRectAndRadius(wr.inflate(6), const Radius.circular(24)),
       Paint()
-        ..color = kGold.withOpacity(.55 * glow)
+        ..color = kGold.withValues(alpha: .55 * glow)
         ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 20),
     );
     drawWinner(wr, 1);
@@ -180,7 +180,7 @@ class VictoryPainter extends CustomPainter {
       Paint()
         ..style = PaintingStyle.stroke
         ..strokeWidth = 2.5
-        ..color = kGold.withOpacity(glow),
+        ..color = kGold.withValues(alpha: glow),
     );
 
     // Onda expansiva y chispas en el punto de impacto
@@ -194,7 +194,7 @@ class VictoryPainter extends CustomPainter {
           Paint()
             ..style = PaintingStyle.stroke
             ..strokeWidth = 14 * (1 - q) + 1
-            ..color = kGold.withOpacity(1 - q),
+            ..color = kGold.withValues(alpha: 1 - q),
         );
       }
       for (final sp in sparks) {
@@ -202,16 +202,16 @@ class VictoryPainter extends CustomPainter {
         if (op <= 0) continue;
         final p = impact + sp.vel * sec + Offset(0, 600 * sec * sec);
         canvas.drawCircle(
-            p, sp.size * 2.2, Paint()..color = kGold.withOpacity(.35 * op)
+            p, sp.size * 2.2, Paint()..color = kGold.withValues(alpha: .35 * op)
               ..maskFilter = const MaskFilter.blur(BlurStyle.normal, 4));
-        canvas.drawCircle(p, sp.size, Paint()..color = const Color(0xFFFFF0C2).withOpacity(op));
+        canvas.drawCircle(p, sp.size, Paint()..color = const Color(0xFFFFF0C2).withValues(alpha: op));
       }
     }
     canvas.restore();
 
     // Destello blanco del impacto
     if (after > 0 && after < .07) {
-      canvas.drawRect(full, Paint()..color = Colors.white.withOpacity(.5 * (1 - after / .07)));
+      canvas.drawRect(full, Paint()..color = Colors.white.withValues(alpha: .5 * (1 - after / .07)));
     }
   }
 

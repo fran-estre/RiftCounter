@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 
 import '../core/colors.dart';
@@ -83,7 +83,7 @@ class _RouletteState extends State<Roulette> with SingleTickerProviderStateMixin
                   onTap: _spin,
                   child: AnimatedBuilder(
                     animation: c,
-                    builder: (_, __) => CustomPaint(
+                    builder: (_, _) => CustomPaint(
                       painter: RoulettePainter(
                         names: widget.names,
                         colors: widget.colors,

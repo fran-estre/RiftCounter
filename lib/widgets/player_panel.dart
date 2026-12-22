@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../core/colors.dart';
@@ -43,7 +43,7 @@ class PlayerPanel extends StatelessWidget {
         boxShadow: on
             ? [
                 const BoxShadow(color: kGold, spreadRadius: 2),
-                BoxShadow(color: kGold.withOpacity(.35), blurRadius: 24),
+                BoxShadow(color: kGold.withValues(alpha: .35), blurRadius: 24),
               ]
             : null,
       ),
@@ -228,7 +228,7 @@ class PlayerPanel extends StatelessWidget {
                 color: Colors.black38,
                 shape: BeveledRectangleBorder(
                   borderRadius: BorderRadius.circular(8),
-                  side: BorderSide(color: kGold.withOpacity(.35)),
+                  side: BorderSide(color: kGold.withValues(alpha: .35)),
                 ),
               ),
               child: Column(mainAxisSize: MainAxisSize.min, children: [
@@ -263,7 +263,7 @@ class PlayerPanel extends StatelessWidget {
                 padding: const EdgeInsets.symmetric(horizontal: 4),
                 backgroundColor: gold ? kGold : Colors.white12,
                 foregroundColor: gold ? kGoldDark : kInk,
-                disabledBackgroundColor: Colors.white.withOpacity(.04),
+                disabledBackgroundColor: Colors.white.withValues(alpha: .04),
                 disabledForegroundColor: Colors.white30,
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
               ),

@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -234,13 +234,13 @@ class _HomePageState extends State<HomePage> {
       opaque: false,
       transitionDuration: Duration.zero,
       reverseTransitionDuration: const Duration(milliseconds: 250),
-      pageBuilder: (_, __, ___) => VictoryScreen(
+      pageBuilder: (_, _, _) => VictoryScreen(
         winner: w,
         shots: shots,
         name: g!.players[w].displayName,
         losers: losers,
       ),
-      transitionsBuilder: (_, a, __, child) => FadeTransition(opacity: a, child: child),
+      transitionsBuilder: (_, a, _, child) => FadeTransition(opacity: a, child: child),
     ));
     celebrating = false;
     if (preview) return;
@@ -305,7 +305,7 @@ class _HomePageState extends State<HomePage> {
               style: TextButton.styleFrom(
                 backgroundColor: gold ? kGold : kBg2,
                 foregroundColor: gold ? kGoldDark : kInk,
-                disabledBackgroundColor: kBg2.withOpacity(.5),
+                disabledBackgroundColor: kBg2.withValues(alpha: .5),
                 disabledForegroundColor: Colors.white30,
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
               ),

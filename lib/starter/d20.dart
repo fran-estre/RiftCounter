@@ -1,6 +1,6 @@
 import 'dart:math' as math;
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:google_fonts/google_fonts.dart';
 
@@ -111,7 +111,7 @@ class D20Painter extends CustomPainter {
       Offset(0, r * .12),
       r * .86,
       Paint()
-        ..color = Colors.black.withOpacity(.45 * opacity)
+        ..color = Colors.black.withValues(alpha: .45 * opacity)
         ..maskFilter = MaskFilter.blur(BlurStyle.normal, r * .12),
     );
     final light = _unit((-.45, -.7, .8));
@@ -122,14 +122,14 @@ class D20Painter extends CustomPainter {
       final base = Color.lerp(
           Color.lerp(Colors.black, color, .42 + .5 * shade)!, Colors.white, .12 * shade * shade)!;
       final path = Path()..addPolygon([for (final p in f.pts) flat(view(p))], true);
-      canvas.drawPath(path, Paint()..color = base.withOpacity(opacity));
+      canvas.drawPath(path, Paint()..color = base.withValues(alpha: opacity));
       canvas.drawPath(
         path,
         Paint()
           ..style = PaintingStyle.stroke
           ..strokeJoin = StrokeJoin.round
           ..strokeWidth = math.max(1, r * .018)
-          ..color = Colors.white.withOpacity(.45 * opacity),
+          ..color = Colors.white.withValues(alpha: .45 * opacity),
       );
       // El número se deforma con la cara, como si estuviera grabado en ella.
       final o = flat(view(f.center)), ex = view(f.right), ey = view(_mul(f.up, -1));
@@ -224,7 +224,7 @@ class _D20DieState extends State<D20Die> with SingleTickerProviderStateMixin {
           onTap: _roll,
           child: AnimatedBuilder(
             animation: c,
-            builder: (_, __) {
+            builder: (_, _) {
               final left = 1 - Curves.easeOutCubic.transform(c.value);
               final jump = math.sin(c.value * math.pi) * .05;
               return Transform.translate(

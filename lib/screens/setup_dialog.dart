@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
 
 import '../core/colors.dart';
@@ -104,7 +104,7 @@ class _SetupDialogState extends State<SetupDialog> {
             backgroundColor: kBg,
             alignment: Alignment.centerLeft,
             padding: const EdgeInsets.symmetric(horizontal: 12),
-            side: BorderSide(color: l != null ? kGold.withOpacity(.5) : Colors.white24),
+            side: BorderSide(color: l != null ? kGold.withValues(alpha: .5) : Colors.white24),
             shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(10)),
           ),
           child: l == null
@@ -143,7 +143,7 @@ class _SetupDialogState extends State<SetupDialog> {
       content: SingleChildScrollView(
         child: Column(mainAxisSize: MainAxisSize.min, crossAxisAlignment: CrossAxisAlignment.start, children: [
           DropdownButtonFormField<String>(
-            value: mode,
+            initialValue: mode,
             dropdownColor: kBg2,
             decoration: const InputDecoration(labelText: 'Modo'),
             items: [
@@ -196,7 +196,7 @@ class _SetupDialogState extends State<SetupDialog> {
             SwitchListTile(
               contentPadding: EdgeInsets.zero,
               value: flip,
-              activeColor: kGold,
+              activeThumbColor: kGold,
               title: const Text('Modo cara a cara'),
               subtitle: const Text('Gira el panel de arriba', style: TextStyle(color: kMute)),
               onChanged: (v) => setState(() => flip = v),
