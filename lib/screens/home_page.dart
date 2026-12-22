@@ -17,6 +17,9 @@ import '../widgets/game_menu.dart';
 import '../widgets/player_panel.dart';
 import 'setup_dialog.dart';
 
+/// Pasos de deshacer que se guardan, en memoria y en disco.
+const kMaxUndo = 60;
+
 class HomePage extends StatefulWidget {
   const HomePage({super.key});
   @override
@@ -58,13 +61,12 @@ class _HomePageState extends State<HomePage> {
   }
 
   void _save() {
-    final u = undo.length > 60 ? undo.sublist(undo.length - 60) : undo;
-    prefs?.setString('rb', jsonEncode({'g': g!.toJson(), 'u': u}));
+    prefs?.setString('rb', jsonEncode({'g': g!.toJson(), 'u': undo}));
   }
 
   void _push() {
     undo.add(jsonEncode(g!.toJson()));
-    if (undo.length > 80) undo.removeAt(0);
+    if (undo.length > kMaxUndo) undo.removeAt(0);
   }
 
   void _log(String m) => g!.log.insert(0, 'R${g!.round}  $m');
