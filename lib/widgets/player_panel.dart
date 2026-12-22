@@ -112,7 +112,8 @@ class PlayerPanel extends StatelessWidget {
         ),
         Expanded(
           child: Row(children: [
-            _round('−', () => onAdjust(-1)),
+            // Con la partida terminada solo se corrige con «Deshacer».
+            _round('−', game.over ? null : () => onAdjust(-1)),
             Expanded(
               child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
                 Flexible(
@@ -126,7 +127,7 @@ class PlayerPanel extends StatelessWidget {
                     style: const TextStyle(fontSize: 13, color: kMute)),
               ]),
             ),
-            _round('+', () => onAdjust(1)),
+            _round('+', game.over ? null : () => onAdjust(1)),
           ]),
         ),
         const SizedBox(height: 6),
@@ -144,7 +145,7 @@ class PlayerPanel extends StatelessWidget {
     return body;
   }
 
-  Widget _round(String t, VoidCallback f) => SizedBox(
+  Widget _round(String t, VoidCallback? f) => SizedBox(
         width: 60,
         height: 60,
         child: TextButton(
@@ -153,6 +154,8 @@ class PlayerPanel extends StatelessWidget {
             shape: const CircleBorder(),
             backgroundColor: Colors.black26,
             foregroundColor: kInk,
+            disabledBackgroundColor: Colors.black12,
+            disabledForegroundColor: Colors.white24,
             padding: EdgeInsets.zero,
           ),
           child: Text(t, style: const TextStyle(fontSize: 30, fontWeight: FontWeight.w800)),
